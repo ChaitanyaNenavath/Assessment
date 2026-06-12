@@ -1,0 +1,32 @@
+[
+  {
+    "load_id": "LD001",
+    "origin": "Dallas, TX",
+    "destination": "Atlanta, GA",
+    "pickup_datetime": "2026-06-25T09:00:00",
+    "delivery_datetime": "2026-06-26T18:00:00",
+    "equipment_type": "Dry Van",
+    "loadboard_rate": 1800,
+    "notes": "No Hazmat",
+    "weight": 20000,
+    "commodity_type": "Furniture",
+    "num_of_pieces": 20,
+    "miles": 780,
+    "dimensions": "48x40x50"
+  },
+  {
+    "load_id": "LD002",
+    "origin": "Chicago, IL",
+    "destination": "Nashville, TN",
+    "pickup_datetime": "2026-06-25T08:00:00",
+    "delivery_datetime": "2026-06-25T20:00:00",
+    "equipment_type": "Reefer",
+    "loadboard_rate": 1500,
+    "notes": "Keep temp 4C",
+    "weight": 12000,
+    "commodity_type": "Food",
+    "num_of_pieces": 10,
+    "miles": 500,
+    "dimensions": "40x40x40"
+  }
+]
